@@ -1,0 +1,42 @@
+{
+  "dataset": {
+    "total": 284807,
+    "normal": 284315,
+    "fraud": 492,
+    "test_total": 56962,
+    "test_fraud": 98
+  },
+  "winner": "Random Forest",
+  "models": {
+    "Logistic Regression": {
+      "precision": 6.1,
+      "recall": 91.84,
+      "f1": 11.44,
+      "roc_auc": 97.22,
+      "tp": 90,
+      "fp": 1386,
+      "fn": 8,
+      "tn": 55478
+    },
+    "Random Forest": {
+      "precision": 96.0,
+      "recall": 73.47,
+      "f1": 83.24,
+      "roc_auc": 95.34,
+      "tp": 72,
+      "fp": 3,
+      "fn": 26,
+      "tn": 56861
+    },
+    "XGBoost": {
+      "precision": 50.0,
+      "recall": 84.69,
+      "f1": 62.88,
+      "roc_auc": 97.34,
+      "tp": 83,
+      "fp": 83,
+      "fn": 15,
+      "tn": 56781
+    }
+  }
+}
