@@ -4,3 +4,4 @@ numpy==2.4.3
 pandas==3.0.1
 joblib==1.5.3
 matplotlib
+xgboost==3.5.0
